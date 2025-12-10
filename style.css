@@ -1,0 +1,44 @@
+
+body {
+    background-color: #fdeaff;
+    font-family: "Segoe UI", sans-serif;
+    color: #444;
+}
+
+.resume-header {
+    background: linear-gradient(135deg, #ff9de2, #a788ff, #6ce0ff);
+    color: white;
+    border-radius: 0 0 20px 20px;
+    padding: 30px 0;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #ff9de2;
+    object-fit: cover;
+}
+
+.resume-container {
+    max-width: 900px;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    border-left: 6px solid #a788ff;
+    padding-left: 10px;
+    color: #8b6cff;
+}
+
+/* CARD */
+.resume-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid #ffd5f7;
+    box-shadow: 0 4px 12px rgba(255, 157, 226, 0.2);
+    margin-bottom: 20px;
+}
